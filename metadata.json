@@ -1,0 +1,6 @@
+{
+  "name": "Restaurante Fátima",
+  "description": "Comida caseira deliciosa e bem servida no coração do bairro. Pratos feitos, salgados crocantes e sobremesas deliciosas direto na sua mesa ou entregues rápidas pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
